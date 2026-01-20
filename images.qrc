@@ -1,0 +1,9 @@
+<RCC>
+    <qresource prefix="/new/prefix1">
+        <file>images/player-mpv.128.png</file>
+        <file>images/Custom-Icon-Design-Pretty-Office-8-Sound-on.256.png</file>
+        <file>images/Iconshock-Super-Vista-General-Music.256.png</file>
+        <file>images/Mahm0udwally-All-Flat-Documents.256.png</file>
+        <file>images/Oxygen-Icons.org-Oxygen-Actions-media-playback-stop.256.png</file>
+    </qresource>
+</RCC>
